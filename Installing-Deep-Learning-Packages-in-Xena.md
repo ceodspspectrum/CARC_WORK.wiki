@@ -1,6 +1,6 @@
 ## Installing Deep Learning Library in Xena ##
 
-This step by step tutorial will guide you for installing deep learning and Machine learning tools in the Xena Server.
+This step by step tutorial will guide you through installing deep learning and Machine learning tools in the Xena Server.
 
 ### Setting up the conda environment for installation ###
 
@@ -16,7 +16,7 @@ This step by step tutorial will guide you for installing deep learning and Machi
 
 		conda info --envs	
 
-4. For the first time installation you need to switch your 	current shell mode to bash.
+4. For the first time installation, you need to switch your current shell mode to bash.
 
 	 	bash 
 
@@ -31,7 +31,7 @@ This step by step tutorial will guide you for installing deep learning and Machi
 
 		 conda install -c anaconda tensorflow-gpu
 
-	b.  **Keras**  Gpu Version 
+	b.  **Keras**  GPU Version 
 
 		 conda install -c anaconda keras-gpu  
 
