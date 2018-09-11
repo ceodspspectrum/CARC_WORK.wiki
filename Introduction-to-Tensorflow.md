@@ -35,16 +35,50 @@ It is important to note that tensorflow requires explicit evaluation i.e tensorf
 defines a computational graph which only gets initialized with values after evaluated. 
 
 example. For numpy
+
 		a=np.zeros((2,2)) ; print(a)
-		immediately gives value of a .
+	immediately gives value of a .
 
 However for tensorflow
+
 		a=tf.zeros((2,2))
-		print(ta) doesn't return the value until
-		print(ta.eval())
+		print(ta) 
+   doesn't return the value until
+		
+               print(ta.eval())
 
 So It is important to understand how tensorflow works and initializes it's environment
 
-Tensorlow uses session object which enscapulates the environment in which the tensors are evaluated.
+Tensorflow uses session object which encapsulates the environment in which the tensors are evaluated.
 
+A tf session for performing multiplication is demonstrated below:
+
+		a= tf.constant(9999999)
+		b=tf.constant(111111111)
+		c=a*b
+		with tf.session() as sess:
+		     print(sess.run(c))
+		     print(c.eval())
+
+
+“TensorFlow programs are usually structured into a construction phase, that assembles a graph, and an execution phase that uses a session to execute ops in the graph.”
+
+Tensorflow Variable:
+“When you train a model you use variables to hold and update parameters. Variables are in-memory buffers  containing tensors”. TensorFlow variables must be initialized before they have 
+values! Contrast with constant tensors
+		
+		W=tf.Variable(tf.zeros((2,2)), name="weights")
+		R=tf.Variable(tf.random_normal((2,2)), name="Random_weights")
+
+		with tf.session() as sess:
+		       sess.run(tf.initialize_all_variables())
+			print(sess.run(W))
+			print(sess.run(R))
+
+Converting numpy data to tensor
+
+		a=np.zeros((3,3))
+		t_a=tf.convert_to_tensor(a)
+		with tf.session() as sess:
+			print(sess.run(t_a))
 
