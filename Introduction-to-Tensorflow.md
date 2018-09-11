@@ -82,3 +82,11 @@ Converting numpy data to tensor
 		with tf.session() as sess:
 			print(sess.run(t_a))
 
+For scalable variable for performing operations we can use `tf.placeholder` which makes dummy nodes that provide entry points for data to computational graph.  And `feed_dict` can be used to map from tf.placeholder vars to data(np arrays,list,etc)
+
+
+		input1= tf.placeholder(tf.float32)
+		input2 = tf.placeholder(tf.float32)
+		output = tf.mul(input1, input2)
+		with tf.Session() as sess:
+			print(sess.run([output], feed_dict={input1:[7.], input2:[2.]}))
