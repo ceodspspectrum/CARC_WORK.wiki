@@ -91,24 +91,32 @@ A login shell session is one in which we are prompted for our user name and pass
 Login shells read one or more startup files as shown below:
 
 
-File        Contents
+File                      Contents \n
 	
-/etc/profile		  A global configuration script that applies to all users.
+/etc/profile		  A global configuration script that applies to all users. 
+
 ~/.bash_profile 	A user's personal startup file. Can be used to extend or override settings in the global 
-                  configuration script.
-~/.bash_login 	  If ~/.bash_profile is not found, bash attempts to read this script.
+                  configuration script. 
+
+~/.bash_login 	  If ~/.bash_profile is not found, bash attempts to read this script. 
+
 ~/.profile 	      If neither ~/.bash_profile nor ~/.bash_login is found, bash attempts to read this file. 
                   This is the default in Debian-based distributions, such as Ubuntu. 
 
+
                   Non-login shell sessions read the following startup files:
 
-                  File
+
                   	
 
-                  Contents
-/etc/bash.bashrc	A global configuration script that applies to all users.
+File                 Contents 
+
+/etc/bash.bashrc	A global configuration script that applies to all users. 
+
 ~/.bashrc 	      A user's personal startup file. Can be used to extend or override settings 
+
                   in the global configuration script. 
+
 
 
 $export PATH
@@ -122,8 +130,8 @@ alias name=value
 
 where name is the name of the new command and value is the text to be executed whenever name is entered on the command line.
 
-alias l='ls -l'
-alias today='date +"%A, %B %-d, %Y"'
+`alias l='ls -l'`
+`alias today='date +"%A, %B %-d, %Y"'`
 we can either define the alias function in bashrc or in terminal. 
 
 the alias command is just another shell builtin. You can create your aliases directly at the command prompt; 
@@ -133,22 +141,23 @@ Shell functions
 Shell functions can be thought of as "scripts within scripts" or little sub-scripts. Let's try one. Open 
 .bashrc with your text editor again and replace the alias for "today" with the following:
 
-if [ -f ~/.bashrc ]; then
+`if [ -f ~/.bashrc ]; then
 	. ~/.bashrc
-fi
+fi`
 
-This is called an if compound command which means if the file "~/.bashrc" exists, then read the "~/.bashrc" file.
+This is called an if compound command which means if the file `~/.bashrc` exists, then read the `~/.bashrc` file.
 
 
-$vim $/.bashrc
-today() {
+`$vim /.bashrc`
+
+`today() {
    echo -n "Today's date is: "
    date +"%A, %B %-d, %Y"
-}
+`}
 
 
 Writing html script in shell
-#!/bin/bash
+`#!/bin/bash
 
 # sysinfo_page - A script to produce an HTML file
 
@@ -162,8 +171,8 @@ echo "<html>
  <body>
    Your page content goes here.
  </body>
- </html>"
+ </html>"`
 
-$ sysinfo_page > sysinfo_page.html
+`$ sysinfo_page > sysinfo_page.html`
 
 Two types of commands are often contained in the environment. They are aliases and shell functions.
