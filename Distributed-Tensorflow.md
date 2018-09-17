@@ -13,3 +13,6 @@ Here, we use the same model for every device, but train the model in each device
 >### Tightly Coupled Parallelism
 In "data parallelism" , we use the same model for every device, but train the model in each device using different training samples. This contrasts with model parallelism, which uses the same data for every device but partitions the model among the devices. Each device will independently compute the errors between its predictions for its training samples and the labeled outputs (correct values for those training samples). Because each device trains on different samples, it computes different changes to the model (the "gradients"). However, the algorithm depends on using the combined results of all processing for each new iteration, just as if the algorithm ran on a single processor. Therefore, each device has to send all of its changes to all of the models at all the other devices.
 ![](https://d3ansictanv2wj.cloudfront.net/figure1-1cd2c0441cf54f2237e3d8720180cb45.png)
+> Figure 1. In data parallelism, devices train with different subsets of the training data. Image courtesy of Jim Dowling. 
+![](https://d3ansictanv2wj.cloudfront.net/figure2-f3599b8db486355f7427b3bb860692c3.png)
+souce : https://www.oreilly.com/ideas/distributed-tensorflow
