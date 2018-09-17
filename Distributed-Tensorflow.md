@@ -1,0 +1,14 @@
+>### In this tutorial, we will explore two different distributed methods for using TensorFlow: # 
+
+* Running parallel experiments over many GPUs (and servers) to search for good hyperparameters. (**Model Parallelism**)
+* Distributing the training of a single network over many GPUs (and servers), reducing training time.(**Data Parallelism**)
+
+***
+>### Model Parallelism
+Different layers in a network may be trained in parallel on different GPUs. This training procedure is commonly known as "model parallelism" 
+
+>### Data parallelism
+Here, we use the same model for every device, but train the model in each device using different training samples.
+
+>### Tightly Coupled Parallelism
+Each device will independently compute the errors between its predictions for its training samples and the labeled outputs (correct values for those training samples). Because each device trains on different samples, it computes different changes to the model (the "gradients"). However, the algorithm depends on using the combined results of all processing for each new iteration, just as if the algorithm ran on a single processor. Therefore, each device has to send all of its changes to all of the models at all the other devices.
