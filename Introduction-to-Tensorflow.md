@@ -14,6 +14,11 @@ Fig 1. Time for Matrix Inversion vs size of Matrix N
 
 Fig 2. Time for Matrix Multiplication vs size of Matrix N  
 
+The implementations can be found here. 
+`https://github.com/ceodspspectrum/CARC_WORK/tree/master/master`
+
+
+
 Tensorflow is a deep learning library which is open sourced by google. It provides primitives for defining functions on tensor and automatically computing their derivatives. Tensorflow uses tensor for data representation which enables them to represent any multidimensional array of numbers. 
 
 **Comparision between Numpy and Tensorflow**
