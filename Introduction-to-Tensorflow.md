@@ -6,8 +6,11 @@ Most of the matrix operations are performed sequentially in the CPU cores. And t
 The GPU Version was deployed on NVIDIA Tesla K40 with 11GB GPU memory with Tensorflow. 
 
 ![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/inv.png)
-![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/mul.png)
+Fig 1. Time for Matrix Inversion vs size of Matrix N  
 
+
+![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/mul.png)
+Fig 2. Time for Matrix Multiplication vs size of Matrix N  
 
 Tensorflow is a deep learning library which is open sourced by google. It provides primitives for defining functions on tensor and automatically computing their derivatives. Tensorflow uses tensor for data representation which enables them to represent any multidimensional array of numbers. 
 
