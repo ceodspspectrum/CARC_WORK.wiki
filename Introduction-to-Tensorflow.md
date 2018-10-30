@@ -5,9 +5,9 @@ Most of the matrix operations are performed sequentially in the CPU cores. And t
 
 The GPU Version was deployed on NVIDIA Tesla K40 with 11GB GPU memory with Tensorflow. 
 
-![](/home/carc/Downloads/mul.png)
+![](https://drive.google.com/open?id=1LKfRs0Jq6w193axn2FcuFu8J53BvZqMA)
 
-
+![](https://drive.google.com/open?id=1psjhY4NmjletzDCdNV9YrdzU7LTTTVCU)
 
 
 Tensorflow is a deep learning library which is open sourced by google. It provides primitives for defining functions on tensor and automatically computing their derivatives. Tensorflow uses tensor for data representation which enables them to represent any multidimensional array of numbers. 
