@@ -1,3 +1,10 @@
+In the current scientific computing world, complex algorithms and rich hardware are able to address the modular demands of computations. Since the development of computer systems, the computing has been faster and efficient with the scaling of hardware to meet the computation goals. A long deficiency of complex hardware for implementation of computationally intensive algorithms was resolved with the current breakthrough of GPU's in high-performance computing for Machine learning and deep learning algorithms. 
+Most of the computing strategies can be simplified into basic linear algebra operations such as addition, multiplication, subtraction, inversion and such. Out of the listed operations, matrix multiplication and inversion are the most computationally intensive operations. 
+
+Most of the matrix operations a re perfomed sequentially in the cpu cores. And the computation time scales with the size of matrix as a factor $$\theta(n^3)$$. Hence, the complexity is proportional to the size of matrices under the constrained hardware with limited cache memory and RAM. The same problem still exists with multicore systems or distributed systems as there's a threshold on the resources mentioned. On the other hand, 
+
+
+
 
 Tensorflow is a deep learning library which is open sourced by google. It provides primitives for defining functions on tensor and automatically computing their derivatives. Tensorflow uses tensor for data representation which enables them to represent any multidimensional array of numbers. 
 
