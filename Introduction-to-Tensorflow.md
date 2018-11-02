@@ -31,7 +31,7 @@ Tensorflow outperforms Numpy array due to its GPU implementations.
 
 **Numpy vs Tensorflow Implementations**
 
-***Numpy***
+***Numpy Implementation of Matrix Addition***
 
 		import numpy as np
 		a=np.zeros((2,2))
@@ -42,7 +42,7 @@ Tensorflow outperforms Numpy array due to its GPU implementations.
 
 
 
-***Tensorflow***
+***Tensorflow Implementation of Matrix Addition***
 
 		import tensorflow as tf 
 		tf.InteractiveSession()
