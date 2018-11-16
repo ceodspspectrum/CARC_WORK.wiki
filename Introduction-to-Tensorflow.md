@@ -7,12 +7,12 @@ The enormous gains in computation time should give researchers a valid reason to
 
 The CPU version was deployed on a multicore processor with 16 cores and 64GB RAM memory with Numpy arrays in python. The GPU Version was deployed on NVIDIA Tesla K40 with 11GB GPU memory with Tensorflow. 
 
-![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/inv.png)
+![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/download1.png)
 
 Fig 1. Time for Matrix Inversion vs size of Matrix N  
 
 
-![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/mul.png)
+![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/download2.png)
 
 Fig 2. Time for Matrix Multiplication vs size of Matrix N  
 
