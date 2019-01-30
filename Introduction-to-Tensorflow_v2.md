@@ -5,7 +5,7 @@ Most matrix operations are performed sequentially in CPU cores and the computati
 
 The enormous gains in computation time should give researchers a valid reason to switch from CPUs to GPUs for computationally heavy operations where the CPU-based operations do not scale with the data at a constant rate. Utilization of this methodology will provide enormous benefits for the computationally heavy domains such as machine learning, deep learning, linear algebra, optimization, data structures etc. To illustrate this statement, we've included benchmarking using intensive linear algebra operations i.e. Matrix multiplication and Matrix-inversion on CPU vs GPU demonstrated further in this code. 
 
-The CPU version was deployed on a multicore processor with 16 cores and 64GB RAM memory with Numpy arrays in python. The GPU Version was deployed on NVIDIA Tesla K40 with 11GB GPU memory with Tensorflow. 
+The CPU version was deployed on a multicore processor with 16 cores and 64GB RAM memory with Numpy arrays in python. The GPU Version was deployed on NVIDIA Tesla K40 with 11GB GPU memory with Tensorflow.  Here the cpu implementations were carried with two different types of numpy compilations. mkl_mul stands for multiplication operation carried with numpy compiled with math kernel library. Nomkl_mul stands for the numpy without math kernel library. mkl based numpy was installed in anaconda enviroment with conda install numpy whereas the numpy installed with pip doesn't integrate math kernel library. Xena has nodes with single GPU and dual GPU. Dual GPU node offers users 2x11GB of computational GPU memory which allows to use a larger batch size and double the size of cores for faster implementation of highly complex  models which has a large number of parameters. the GPU_mul corresponds to multiplication operations carried with single GPU nodes and dualgpu_mul corresonds to the one carried with dual  GPU node. Another interesting benchmarking is carried for inversion operation for the similar cases as done for multiplication
 
 ![](https://github.com/ceodspspectrum/CARC_WORK/blob/master/download2.png)
 
@@ -20,7 +20,7 @@ The implementations can be found here.
 `https://github.com/ceodspspectrum/CARC_WORK/tree/master/master`
 
 
-Tensorflow is a deep learning library which is provided by Google in an  open source format. It provides primitives for defining functions on tensor and automatically computing their derivatives. Tensorflow uses tensor for data representation which enables them to represent any multidimensional array of numbers. 
+Tensorflow is an open source deep learning library provided by Google. It provides primitives for functions definitions on tensor and a mechanism to compute their derivatives automatically. It uses a tensor to represent any multidimensional array of numbers. 
 
 **Comparision between Numpy and Tensorflow**
 
@@ -52,8 +52,7 @@ Tensorflow outperforms Numpy array due to its GPU implementations.
 		a.get_shape()
 		tf.reshape(b,(1,3)).eval()
 
-It is important to note that tensorflow requires explicit evaluation i.e tensorflow computation 
-defines a computational graph which only gets initialized with values after a session has been evaluated. 
+It is important to note that tensorflow requires explicit evaluation i.e tensorflow computation defines a computational graph which only gets initialized with values after a session has been evaluated. 
 
 example. For numpy
 
@@ -81,12 +80,9 @@ A tf session for performing multiplication is demonstrated below:
 		     print(sess.run(c))
 		     print(c.eval())
 
-
-“TensorFlow programs are usually structured into a construction phase, that assembles a graph, and an execution phase that uses a session to execute ops in the graph.”-CITE
-
+Tensorflow firstly structures the programs, creates a graph integrating the variables and uses session to exectute the process.
 Tensorflow Variable:
-“When you train a model you use variables to hold and update parameters. Variables are in-memory buffers  containing tensors”.______CITE______TensorFlow variables must be initialized before they have 
-values! Contrast with constant tensors
+Similar to other programming language variables, tensorflow uses a varaible object to store and update the parameters. They are stored in memory buffers that contains tensors. TensorFlow variables must be initialized before they have  values! Contrast with constant tensors
 		
 		W=tf.Variable(tf.zeros((2,2)), name="weights")
 		R=tf.Variable(tf.random_normal((2,2)), name="Random_weights")
