@@ -57,13 +57,15 @@ It is important to note that tensorflow requires explicit evaluation i.e tensorf
 example. For numpy
 
 		a=np.zeros((2,2)) ; print(a)
-	immediately gives value of a .
+
+immediately gives value of a .
 
 However for tensorflow
 
 		a=tf.zeros((2,2))
 		print(ta) 
-   doesn't return the value until
+
+doesn't return the value until
 		
                print(ta.eval())
 
